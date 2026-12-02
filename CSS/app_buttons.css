@@ -1,0 +1,48 @@
+.app_row {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    width: 100%;
+    margin-top: 8px;
+}
+
+#app_row_text {
+    width: 100%;
+    text-align: center;
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #174A7E;
+}
+
+.app_row a {
+    display: grid;
+    grid-template-columns: 40px auto;
+    align-items: center;
+    column-gap: 12px;
+    padding: 8px 12px;
+    background-color: #222222;
+    color: #FFFFFF;
+    text-decoration: none;
+    border-radius: 10px;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.app_row a svg {
+    width: 40px;
+    fill: #FFFFFF;
+    grid-row: span 2;
+}
+
+.app_row a p {
+    font-size: 0.8em;
+}
+
+.app_row a strong {
+    font-size: 1.5em;
+}
+
+.app_row a:hover {
+    background-color: #28679E;
+    transform: scale(1.05);
+}

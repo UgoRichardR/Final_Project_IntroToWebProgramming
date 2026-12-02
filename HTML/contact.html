@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Contact - The Greek Korner</title>
+        <link rel="stylesheet" href="../CSS/default_page.css">
+        <link rel="stylesheet" href="../CSS/navbar.css">
+        <link rel="stylesheet" href="../CSS/contact.css">
+    </head>
+
+    <body>
+        <div id="container">
+            <header>
+                <nav class="navbar">
+                    <ul class="nav_list">
+                        <li class="nav_list_item"><a href="index.html">Home</a></li>
+                        <li class="nav_list_item"><a href="menu.html">Menu</a></li>
+                        <li class="nav_list_item"><a href="gallery.html">Gallery</a></li>
+                        <li class="nav_list_item"><a href="contact.html">Contact</a></li>
+                        <li class="nav_list_item"><a href="location.html">Location</a></li>
+                    </ul>
+
+                    <div class="hamburger_menu">
+                        <img src="../Images/icons/hamburger-menu.svg" alt="Navigation Icon">
+
+                        <ul class="hamburger_list_menu">
+                            
+                            <li class="nav_list_hamburger_menu"><a href="index.html">Home</a></li>
+                            <li class="nav_list_hamburger_menu"><a href="menu.html">Menu</a></li>
+                            <li class="nav_list_hamburger_menu"><a href="gallery.html">Gallery</a></li>
+                            <li class="nav_list_hamburger_menu"><a href="contact.html">Contact</a></li>
+                            <li class="nav_list_hamburger_menu"><a href="location.html">Location</a></li>
+                        </ul>
+                    </div>
+                </nav>
+            </header>
+            <main>
+                <div id="left_content">
+                </div>
+
+                <div id="main_content">
+                    <h2 id="page_title">Contact Us</h2>
+                    <form action="#" method="post" id="contact_form">
+                        <fieldset>
+                            <legend>Send us a message</legend>
+
+                            <div class="form_item">
+                                <label for="form_name">Full Name:</label>
+                                <input name="name" type="text" id="form_name" placeholder="Your Name" required>
+                            </div>
+
+                            <div class="form_item">
+                                <label for="form_phone">Phone Number:</label>
+                                <input name="phone" type="tel" id="form_phone" placeholder="(123) 456-7890">
+                            </div>
+
+                            <div class="form_item">
+                                <label for="form_email">Email:</label>
+                                <input name="email" type="email" id="form_email" placeholder="example@email.com" required>
+                            </div>
+
+                            <div class="form_item">
+                                <label for="form_subject">Subject:</label>
+                                <input name="subject" type="text" id="form_subject" placeholder="Subject of your message" required>
+                            </div>
+
+                            <div class="form_item">
+                                <label for="form_message">Message:</label>
+                                <textarea name="message" id="form_message" placeholder="How can we help you?" required></textarea>
+                            </div>
+
+                            <button class="button" type="submit" id="form_submit">Send Message</button>
+                        </fieldset>
+                    </form>
+                </div>
+
+                <div id="right_content">
+                </div>
+            </main>
+        </div>
+    </body>
+</html>

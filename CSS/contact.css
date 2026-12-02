@@ -1,0 +1,80 @@
+#contact_form {
+    width: 100%;
+}
+
+#contact_form fieldset {
+    border: 2px solid #28679E;
+    border-radius: 5px;
+    padding: 25px;
+}
+
+#contact_form legend {
+    font-size: 1.5em;
+    color: #28679E;
+    padding: 0 10px;
+    font-weight: bold;
+}
+
+.form_item {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 24px;
+}
+
+.form_item label {
+    font-size: 1.1em;
+    font-weight: bold;
+}
+
+.form_item input, .form_item textarea {
+    width: 96.5%;
+    padding: 12px;
+    border: 1px solid #BBBBBB;
+    border-radius: 6px;
+    background-color: #F4F4F4;
+    color: #222222;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 1em;
+    transition: border-color 0.2s ease;
+}
+
+.form_item input:focus, .form_item textarea:focus {
+    outline: none;
+    border-color: #28679E;
+    background-color: #FFFFFF;
+}
+
+.form_item textarea {
+    min-height: 175px;
+    resize: vertical;
+}
+
+#form_submit {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 6px;
+    background-color: #174A7E;
+    color: #FFFFFF;
+    font-family: inherit;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+#form_submit:hover {
+    background-color: #28679E;
+}
+
+input,
+textarea {
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+input:focus,
+textarea:focus {
+    outline: none;
+    border-color: #28679E;
+    box-shadow: 0 0 0 3px #DCECF7;
+}

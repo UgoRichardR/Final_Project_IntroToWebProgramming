@@ -1,0 +1,82 @@
+.navbar a {
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 500;
+    color: #DCECF7;
+}
+
+.navbar {
+    display: flex;
+    background-color: #28679E;
+    height: 50px;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.nav_list {
+    display: flex;
+    list-style: none;
+    gap: 50px;
+}
+
+.navbar a:hover {
+    color: #90CAF9;
+}
+
+.hamburger_menu {
+    position: absolute;
+    display: none;
+}
+
+.hamburger_list_menu {
+    display: none;
+}
+
+.navbar {
+    position: relative;
+}
+
+@media (max-width: 700px) {
+    .nav_list {
+        display: none;
+    }
+
+    .hamburger_menu {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: absolute;
+        right: 16px;
+        height: 100%;
+    }
+
+    .hamburger_menu img {
+        width: 30px;
+        cursor: pointer;
+    }
+
+    .hamburger_list_menu {
+        position: absolute;
+        top: 100%;
+        right: -16px;
+        width: 200px;
+        background-color: #174A7E;
+        list-style: none;
+    }
+
+    .hamburger_menu:hover .hamburger_list_menu,
+    .hamburger_menu:focus-within .hamburger_list_menu {
+        display: block;
+    }
+
+    .nav_list_hamburger_menu a {
+        display: block;
+        padding: 16px 24px;
+        transition: background-color 0.2s ease;
+    }
+
+    .nav_list_hamburger_menu a:hover {
+        background-color: #28679E;
+    }
+}
+

@@ -1,0 +1,62 @@
+.store_img {
+    margin-bottom: 32px;
+}
+
+.store_img img {
+    display: block;
+    width: 100%;
+    border-radius: 15px;
+}
+
+.store_info {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    line-height: 1.5;
+}
+
+.store_info a {
+    color: #28679E;
+    text-decoration: none;
+}
+
+.visit-parking {
+    font-size: 1.5em;
+    color: #28679E;
+    margin-top: 16px;
+}
+
+.hours {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.hours td {
+    padding: 12px 8px;
+    border-bottom: 1px solid #CCCCCC;
+}
+
+.hours td:last-child {
+    text-align: right;
+}
+
+.notice {
+    font-size: 0.9em;
+    color: #666666;
+    font-style: italic;
+}
+
+.store_info .button {
+    align-self: flex-start;
+    background-color: #174A7E;
+    color: #FFFFFF;
+    padding: 12px 24px;
+    width: 95%;
+    text-align: center;
+    border-radius: 8px;
+    transition: background-color 0.2s ease;
+}
+
+.store_info .button:hover {
+    background-color: #28679E;
+}

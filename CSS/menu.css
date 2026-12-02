@@ -1,0 +1,44 @@
+
+.item_name {
+    font-size: 2em;
+    margin-top: 64px;
+    color: #28679E;
+}
+
+.main_item:first-of-type .item_name {
+    margin-top: 0;
+}
+
+.item_list {
+    list-style: none;
+}
+
+.item_list_item_info {
+    margin-top: 16px;
+    margin-left: 16px;
+    max-width: 50%;
+    overflow-wrap: break-word;
+}
+
+.item_list_item:first-child .item_list_item_info {
+    margin-top: 8px;
+}
+
+.item_list_item_name {
+    color: #222222;
+    font-weight: bold;
+}
+
+.item_list_item_desc {
+    color: #666666;
+}
+
+.item_list_item_price {
+    color: #222222;
+}
+
+@media (max-width: 700px) {
+    .item_list_item_info {
+        max-width: 100%;
+    }
+}

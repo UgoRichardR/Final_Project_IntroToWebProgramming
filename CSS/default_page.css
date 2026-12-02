@@ -1,0 +1,95 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+    height: 100%;
+}
+
+body {
+    height: 100%;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-color: #FFFFFF;
+    color: #222222;
+}
+
+#container {
+    display: grid;
+    grid-template-rows: 50px auto 0px;
+    min-height: 100%;
+}
+
+main {
+    display: grid;
+    grid-template-columns: 2fr 4fr 2fr;
+}
+
+#left_content, #right_content {
+    background-color: #174A7E;
+}
+
+#main_content {
+    padding: 16px 64px 64px;
+    min-width: 0;
+}
+
+#page_title {
+    font-size: 5em;
+    margin-bottom: 32px;
+    color: #222222;
+}
+
+#up_button {
+    position: fixed;
+    right: 7%;
+    bottom: 50px;
+}
+
+#up_button img {
+    height: 70px;
+    transition: transform 0.2s ease;
+}
+
+#up_button:hover img {
+    transform: scale(1.1);
+}
+
+.button {
+    transition: transform 0.15s ease;
+}
+
+.button:active {
+    transform: scale(0.95);
+}
+
+.hamburger_menu:hover .hamburger_list_menu {
+    display: block;
+    animation: fade_in 0.3s ease-out;
+}
+
+@media (max-width: 700px) {
+    main {
+        grid-template-columns: 1fr;
+    }
+
+    #left_content,
+    #right_content {
+        display: none;
+    }
+
+    #main_content {
+        padding: 16px 24px 32px;
+    }
+}
+
+@keyframes fade_in {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
